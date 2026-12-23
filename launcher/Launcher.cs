@@ -186,7 +186,7 @@ internal static class Launcher
         throw new DirectoryNotFoundException(
             "找不到 " + ProjectDirName + " 项目或它的 .venv。\n" +
             "已查找: " + baseDir + " 以及 " + Path.Combine(baseDir, ProjectDirName) + "\n" +
-            "请把本程序放在工作区根目录，并保持项目文件夹完整。");
+            "请把本程序放在项目根目录（与 README.md、src、.venv 同级）。");
     }
 
     private static bool PortIsFree(int port)

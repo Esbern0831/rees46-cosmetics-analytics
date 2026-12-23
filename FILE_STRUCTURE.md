@@ -19,6 +19,7 @@ rees46-cosmetics-analytics/
 ├── README.md                         # 项目主页：亮点、图表、设计灵感、复现步骤
 ├── FILE_STRUCTURE.md                 # 本文件：结构和检阅指南
 ├── readme2.md                        # 一键启动器 exe 的实现说明、行为矩阵、构建方式与整合稿
+├── 启动美妆数据看板.exe               # 本地一键启动器（.gitignore 的 *.exe 规则排除，不上传）
 ├── requirements.txt                  # 固定版本依赖（DuckDB / pandas / Plotly / Streamlit 等）
 ├── .gitignore                        # 忽略 .venv、data/raw、data/processed、缓存等
 │
@@ -31,7 +32,7 @@ rees46-cosmetics-analytics/
 │
 ├── launcher/
 │   ├── Launcher.cs                   # 原生 C# 启动器源码（.NET Framework 4.8）：选端口、起 Streamlit、健康检查、开浏览器、Job Object 清理
-│   └── build_exe.ps1                 # 用 Windows 自带 csc.exe 重新编译 exe，并复制到工作区根目录
+│   └── build_exe.ps1                 # 用 Windows 自带 csc.exe 重新编译 exe，并复制到项目根目录
 │
 ├── src/
 │   ├── __init__.py
@@ -84,13 +85,13 @@ rees46-cosmetics-analytics/
 └── .venv/                            # 本地 Python 3.13 虚拟环境，.gitignore 排除（保留用于运行）
 ```
 
-工作区根目录（与项目文件夹同级）还有一个构建好的本地启动器：
+项目根目录（与 `README.md`、`src`、`.venv` 同级）还有一个构建好的本地启动器：
 
 ```text
-E:\deepseek-harness\default-workspace\启动美妆数据看板.exe
+启动美妆数据看板.exe
 ```
 
-它约 14.5 KiB（14,848 字节），双击即可启动看板；不在 Git 仓库内，不属于 44 个跟踪文件。详见 [readme2.md](readme2.md)。
+它约 15 KiB（15,360 字节），双击即可启动看板；被 `.gitignore` 的 `*.exe` 规则排除，**不随 Git 提交、不上传 GitHub**，不属于 44 个跟踪文件。详见 [readme2.md](readme2.md)。
 
 ## 数据流（复现顺序）
 
@@ -108,14 +109,14 @@ tests/*                                → 校验分类规则与聚合结果的�
 
 - **代码/报告**：已完成；8 个单元与一致性测试通过；5 个 Streamlit 页面 AppTest 通过。
 - **一键启动器**：已构建并做冒烟测试（exe 启动 → health 200 → 关闭控制器后端口释放）。
-- **Git**：本地仓库已初始化（`main` 分支），44 个应跟踪文件已完成首次 commit；等待创建 GitHub 仓库并 push。
+- **Git**：已推送到 GitHub（`main` 跟踪 `origin/main`）；当前 44 个跟踪文件，首次提交为 `51e5db9`。
 - **不进 Git 的内容**：`.venv/`、`data/raw/`、`data/processed/`、`.idea/`、`logs/`、构建缓存等；已在 `.gitignore` 中排除。
 - **已清理**：测试过程中产生的 `.tmp/`、`wheelhouse/`、`.cache/`、`__pycache__/`、`launcher/dist/`、`logs/` 等已删除。项目根目录只保留可读源码、文档、聚合数据和运行环境。
 
 ## 快速自检
 
 ```powershell
-cd E:\deepseek-harness\default-workspace\rees46-cosmetics-analytics
+# 以下命令在项目根目录（与 README.md 同级）执行
 
 # 测试
 .\.venv\Scripts\python.exe -m unittest discover -s tests -v

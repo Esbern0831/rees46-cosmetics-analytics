@@ -117,6 +117,8 @@ Streamlit 看板也同步切换到同一主题：暖纸背景、深墨色侧栏�
 ```text
 rees46-cosmetics-analytics/
 ├── README.md
+├── readme2.md                     # 一键启动器 exe 的说明与构建方式
+├── 启动美妆数据看板.exe           # 本地一键启动器（.gitignore 忽略，不上传）
 ├── requirements.txt
 ├── .gitignore
 ├── .streamlit/
@@ -200,7 +202,7 @@ macOS / Linux 将 `.venv\Scripts\python.exe` 换成 `.venv/bin/python` 即可；
 **首次启动常见问题（Windows）**：如果终端出现 `[WinError 5] 拒绝访问: 'C:\\Users\\<用户名>\\.streamlit'`，这是 Streamlit 首次运行想在该目录写入邮箱凭证但被系统权限拦截。本项目已在 `.streamlit/config.toml` 中设置 `server.showEmailPrompt = false` 跳过首次邮箱提示；请确认从项目根目录启动（这样 Streamlit 才会读取项目配置）：
 
 ```powershell
-cd E:\deepseek-harness\default-workspace\rees46-cosmetics-analytics
+# 在项目根目录（与 README.md 同级）执行
 .\.venv\Scripts\python.exe -m streamlit run src\app.py
 ```
 
@@ -208,9 +210,9 @@ cd E:\deepseek-harness\default-workspace\rees46-cosmetics-analytics
 
 ### 一键启动器（Windows）
 
-工作区根目录已放好原生小启动器 `启动美妆数据看板.exe`（约 15 KB，.NET Framework 4.8，无需临时解压）。双击即可：自动选择空闲端口 → 用项目 `.venv` 启动 Streamlit → 等待健康检查通过 → 打开默认浏览器。**关闭浏览器标签不会停止服务；关闭启动器弹出的控制台窗口（或按 `Ctrl+C`）会停止 Streamlit 并释放端口。** 端口 8501 被占用时会自动顺延到下一个空闲端口，实际地址和控制台日志以窗口显示为准；启动器日志在 `logs/launcher.log`。
+项目根目录（与 `README.md` 同级）已放好原生小启动器 `启动美妆数据看板.exe`（约 15 KB，.NET Framework 4.8，无需临时解压）。双击即可：自动选择空闲端口 → 用项目 `.venv` 启动 Streamlit → 等待健康检查通过 → 打开默认浏览器。**关闭浏览器标签不会停止服务；关闭启动器弹出的控制台窗口（或按 `Ctrl+C`）会停止 Streamlit 并释放端口。** 端口 8501 被占用时会自动顺延到下一个空闲端口，实际地址和控制台日志以窗口显示为准；启动器日志在 `logs/launcher.log`。
 
-exe 位于工作区根目录（不在本 Git 仓库内），依赖本项目文件夹和 `.venv`，不能单独拷走运行。源码、行为矩阵、日志位置、注意事项与重新构建方法见 [readme2.md](readme2.md)。
+exe 位于项目根目录，但被 `.gitignore` 的 `*.exe` 规则忽略，**不随 Git 提交 / 不上传 GitHub**；它依赖本地项目与 `.venv`，不能单独拷走运行。从 GitHub 克隆仓库后，请先按上面的 Python / Streamlit 命令启动，或运行 `launcher\build_exe.ps1` 重新生成本地 exe。源码、行为矩阵、日志位置、注意事项与重新构建方法见 [readme2.md](readme2.md)。
 
 ## 口径摘要
 
