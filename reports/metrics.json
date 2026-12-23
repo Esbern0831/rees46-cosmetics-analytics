@@ -1,0 +1,122 @@
+{
+  "generated_at_utc": "2026-12-23T04:55:55+00:00",
+  "snapshot_timestamp_utc": "2020-02-29 23:59:59",
+  "source": {
+    "name": "eCommerce Events History in Cosmetics Shop (REES46 / Open CDP)",
+    "url": "https://www.kaggle.com/datasets/mkechinov/ecommerce-events-history-in-cosmetics-shop",
+    "license": "Data files © Original Authors — free use with attribution per dataset page"
+  },
+  "buyers": 110518,
+  "orders": 155617,
+  "purchase_units": 1286102,
+  "revenue": 6344593.06,
+  "aov": 40.77,
+  "avg_units_per_order": 8.26,
+  "avg_unit_price": 4.93,
+  "avg_orders_per_buyer": 1.41,
+  "repeat_buyers": 23303,
+  "repeat_buyer_pct": 21.09,
+  "repeat_buyer_revenue": 3048764.62,
+  "repeat_buyer_rev_pct": 48.05,
+  "repeat_30d": {
+    "eligible_buyers": 91979,
+    "repeat_buyers": 12614,
+    "pct": 13.71
+  },
+  "time_to_second_purchase": {
+    "buyers_with_second_order": 23302,
+    "p25_days": 7,
+    "median_days": 22,
+    "p75_days": 46
+  },
+  "repurchase_timing": {
+    "buyers_with_second_order": 23302,
+    "days_observed_max": 149,
+    "pct_within_7d": 25.7,
+    "pct_within_30d": 60.76,
+    "pct_within_90d": 94.53
+  },
+  "cohort_sizes": {
+    "2019-10": 25762,
+    "2019-11": 26761,
+    "2019-12": 19702,
+    "2020-01": 20427,
+    "2020-02": 17866
+  },
+  "users": 1639358,
+  "behavior_segments": {
+    "仅浏览/未加购用户": 1240139,
+    "加购未购用户": 288701,
+    "一次性购买用户": 87215,
+    "复购用户（≥2单）": 23303
+  },
+  "cart_abandon": {
+    "cart_sessions": 985780,
+    "abandoned_sessions": 859491,
+    "pct": 87.19,
+    "median_abandoned_cart_value": 11.83
+  },
+  "rfm_segment_buyers": {
+    "重要发展客户": 33058,
+    "重要价值客户": 8262,
+    "重要挽留客户": 24002,
+    "一般发展客户": 24940,
+    "一般挽留客户": 19208,
+    "重要保持客户": 988,
+    "一般价值客户": 52,
+    "一般保持客户": 8
+  },
+  "brand": {
+    "missing_revenue_pct": 40.34,
+    "top10_known_revenue_pct": 28.4,
+    "brand_count_including_missing": 251
+  },
+  "data_quality": {
+    "raw_rows": 20692840,
+    "clean_rows": 19583742,
+    "duplicate_rows_removed": 1109098,
+    "duplicate_pct": 5.36,
+    "duplicates_by_event_type": {
+      "remove_from_cart": 991820,
+      "cart": 115342,
+      "view": 1031,
+      "purchase": 905
+    },
+    "null_brand_pct": 42.2,
+    "null_category_code_pct": 98.25,
+    "nonpositive_purchase_rows": 120,
+    "null_session_rows": 4085,
+    "distinct_products": 54571,
+    "distinct_brands": 273,
+    "distinct_sessions": 4535941
+  },
+  "funnel_ordered": {
+    "view_sessions": 4280701,
+    "view_cart": 587930,
+    "view_cart_purchase": 71414,
+    "purchase_sessions": 155617,
+    "view_to_cart_pct": 13.73,
+    "cart_to_purchase_pct": 12.15,
+    "overall_pct": 1.67
+  },
+  "funnel_unordered": {
+    "view_sessions": 4280701,
+    "view_cart": 788430,
+    "view_cart_purchase": 106526,
+    "view_to_cart_pct": 18.42,
+    "cart_to_purchase_pct": 13.51,
+    "overall_pct": 2.49
+  },
+  "purchase_session_composition": {
+    "浏览 + 加购": 106526,
+    "仅加购": 19763,
+    "仅直接购买": 19442,
+    "仅浏览": 9886
+  },
+  "event_counts": {
+    "view": 9656790,
+    "cart": 5652991,
+    "remove_from_cart": 2987859,
+    "purchase": 1286102
+  }
+}

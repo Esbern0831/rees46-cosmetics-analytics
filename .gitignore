@@ -1,0 +1,27 @@
+.venv/
+.idea/
+.tmp/
+.cache/
+wheelhouse/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Raw and intermediate data are not committed (the archive is ~450 MB).
+data/raw/
+data/processed/
+*.duckdb
+*.duckdb.wal
+logs/
+tmp/
+*.exe
+launcher/build/
+launcher/dist/
+launcher/*.spec
+
+# Local secrets
+.env
+.streamlit/secrets.toml
+
+# Local oral-report deliverable (not uploaded to GitHub)
+reports/*.docx

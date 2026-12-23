@@ -1,0 +1,14 @@
+[theme]
+primaryColor = "#2B8A7E"
+backgroundColor = "#F5F0E6"
+secondaryBackgroundColor = "#FBF7EF"
+textColor = "#17242D"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Avoid the first-run email prompt and any write to ~/.streamlit/credentials.toml
+# (some Windows profiles deny writes to C:\Users\<name>\.streamlit).
+showEmailPrompt = false
